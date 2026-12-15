@@ -1,0 +1,16 @@
+{
+  "name": "access-check-ui-tests",
+  "private": true,
+  "description": "Isolated DOM tests for the generated subscription report",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "30.5.2",
+    "jsdom": "26.1.0"
+  },
+  "overrides": {
+    "glob": "15.0.5",
+    "minimatch": "11.0.13"
+  }
+}
