@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="474" viewBox="0 0 840 474" role="img">
+<title>От оплаты до доступа. Вымышленные данные по десяти заказам, срок тридцать секунд.</title>
+<rect width="840" height="474" fill="white" rx="18"/>
+<g font-family="Arial, sans-serif">
+<text x="28" y="39" font-size="25" font-weight="700" fill="#20224D" text-anchor="start">От оплаты до доступа</text>
+<text x="810" y="36" font-size="15" font-weight="400" fill="#5E6280" text-anchor="end">Учебные данные · 10:05:00</text>
+<text x="28" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="start">Заказ</text>
+<text x="628" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="end">Время</text>
+<text x="670" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="start">Статус</text>
+<text x="120" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="middle">0 с</text>
+<path d="M120 90v312" stroke="#DCDEEC" />
+<text x="225" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="middle">15 с</text>
+<path d="M225 90v312" stroke="#DCDEEC" />
+<text x="330" y="78" font-size="14" font-weight="700" fill="#5143D6" text-anchor="middle">30 с</text>
+<path d="M330 90v312" stroke="#5143D6" stroke-dasharray="5 3"/>
+<text x="435" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="middle">45 с</text>
+<path d="M435 90v312" stroke="#DCDEEC" />
+<text x="540" y="78" font-size="14" font-weight="400" fill="#5E6280" text-anchor="middle">60 с</text>
+<path d="M540 90v312" stroke="#DCDEEC" />
+<text x="28" y="107" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A101</text>
+<path d="M120 102H148" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="148" cy="102" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="107" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">4 с</text>
+<text x="670" y="107" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="139" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A102</text>
+<path d="M120 134H379" stroke="#AF4129"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="379" cy="134" r="4.5" stroke="#AF4129" fill="#AF4129" stroke-width="2"/>
+<text x="628" y="139" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">37 с</text>
+<text x="670" y="139" font-size="16" font-weight="400" fill="#AF4129" text-anchor="start">С задержкой</text>
+<text x="28" y="171" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A103</text>
+<path d="M120 166H183" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="183" cy="166" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="171" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">9 с</text>
+<text x="670" y="171" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="203" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A104</text>
+<path d="M120 198H330" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="330" cy="198" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="203" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">30 с</text>
+<text x="670" y="203" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="235" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A105</text>
+<path d="M120 230H162" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="162" cy="230" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="235" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">6 с</text>
+<text x="670" y="235" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="267" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A106</text>
+<path d="M120 262H204" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="204" cy="262" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="267" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">12 с</text>
+<text x="670" y="267" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="299" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A107</text>
+<path d="M120 294H239" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="239" cy="294" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="299" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">17 с</text>
+<text x="670" y="299" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="331" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A108</text>
+<path d="M120 326H491" stroke="#AF4129" stroke-dasharray="6 6" stroke-linecap="round" stroke-width="4"/>
+<circle cx="491" cy="326" r="4.5" stroke="#AF4129" fill="white" stroke-width="2"/>
+<text x="628" y="331" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">53 с</text>
+<text x="670" y="331" font-size="16" font-weight="400" fill="#AF4129" text-anchor="start">Нет отметки</text>
+<text x="28" y="363" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A109</text>
+<path d="M120 358H155" stroke="#08765A"  stroke-linecap="round" stroke-width="4"/>
+<circle cx="155" cy="358" r="4.5" stroke="#08765A" fill="#08765A" stroke-width="2"/>
+<text x="628" y="363" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">5 с</text>
+<text x="670" y="363" font-size="16" font-weight="400" fill="#08765A" text-anchor="start">Вовремя</text>
+<text x="28" y="395" font-size="16" font-weight="400" fill="#20224D" text-anchor="start">A110</text>
+<path d="M120 390H204" stroke="#5E6280" stroke-dasharray="6 6" stroke-linecap="round" stroke-width="4"/>
+<circle cx="204" cy="390" r="4.5" stroke="#5E6280" fill="white" stroke-width="2"/>
+<text x="628" y="395" font-size="16" font-weight="600" fill="#20224D" text-anchor="end">12 с</text>
+<text x="670" y="395" font-size="16" font-weight="400" fill="#5E6280" text-anchor="start">Ожидание</text>
+<text x="28" y="444" font-size="16" font-weight="400" fill="#5E6280" text-anchor="start">Пунктирная полоса — выдача пока не подтверждена. Срок выдачи — 30 секунд.</text>
+</g></svg>
