@@ -61,31 +61,48 @@ function App(){
   const [busy,setBusy]=useState(false);
   const [error,setError]=useState('');
   const [message,setMessage]=useState('');
+  const rows=data?.orders.filter(o => filter==='all'||filter===o.state) ?? [];
+  const order=rows.find(o=>o.id===id) || rows[0];
   async function call(action='orders') {
     if (busy) return;
     setBusy(true);
-    setError('');
     setMessage('');
     try {
       const response=await fetch('/api/'+action, {method:action==='orders'?'GET':'POST',headers:{'X-Demo':'access-lab'}});
       const state=await response.json();
       if(!response.ok) throw new Error(errors[state.error]||'Не удалось обновить состояние заказа.');
       setData(state);
+      setError('');
       if (action==='reset') {
         setId('A108'); setFilter('all'); setMessage('Исходные заказы восстановлены.');
       } else if (state.result) {
         setId(state.result.order);
         setMessage(state.result.order+' · '+labels[state.result.kind]);
         if(filter!=='all' && state.orders.find(o=>o.id===state.result.order).state!==filter)setFilter('all');
+      } else if (error && data) {
+        // After a lost response, keep the affected order in view even when its status changed.
+        if (order) {
+          setId(order.id);
+          if (filter!=='all' && state.orders.find(o=>o.id===order.id)?.state!==filter) setFilter('all');
+        }
+        setMessage('Состояние заказов обновлено.');
       }
     } catch (e) {
-      setError(e instanceof TypeError ? 'Стенд не отвечает. Проверьте подключение к локальному серверу.' : e.message);
+      setError(e instanceof TypeError ? 'Не удалось получить ответ сервера.' : e.message);
     } finally { setBusy(false); }
   }
   useEffect(()=>{ call(); },[]);
-  if(!data)return <main className="loader">{error ? <><p role="alert">{error}</p><button onClick={()=>call()}>Повторить</button></> : <p>Загружаю учебные заказы…</p>}</main>;
-  const rows=data.orders.filter(o => filter==='all'||filter===o.state);
-  const order=rows.find(o=>o.id===id) || rows[0];
+  if(error)return <main className="loader">
+    <div className="recovery">
+      <h1>{data?'Проверьте состояние заказов':'Не удалось загрузить заказы'}</h1>
+      <p role="alert">{error}</p>
+      {data&&<p>Сервер мог выполнить операцию. Обновите данные, чтобы увидеть результат.</p>}
+      <button className="secondary" disabled={busy} onClick={()=>call('orders')}>
+        <Icon name="reset"/>{busy?'Обновляю…':data?'Обновить':'Повторить'}
+      </button>
+    </div>
+  </main>;
+  if(!data)return <main className="loader"><p>Загружаю учебные заказы…</p></main>;
   const events=data.events.filter(e=>e.order===order?.id).reverse();
   const next=data.queue[0];
   const repeat=order?.state!=='unpaid';
@@ -159,7 +176,6 @@ function App(){
     <div className="foot">
       <small>Данные вымышлены. Списаний нет.</small>
       <span role="status" aria-live="polite">{message}</span>
-      {error&&<span role="alert">{error} <button onClick={()=>call()}>Обновить</button></span>}
     </div>
   </main>;
 }
